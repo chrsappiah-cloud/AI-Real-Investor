@@ -218,7 +218,7 @@ enum InvestorSampleData {
             state: SyncState.cloudReady.rawValue,
             lastBackupAt: .now.addingTimeInterval(-3_600),
             deviceScope: "Private user database",
-            note: "CloudKit entitlement is scaffolded. Configure container ID, conflict policy, and role governance before production sync."
+            note: "Secure backup workflow is scaffolded. Configure a production sync provider, conflict policy, and role governance before release."
         ))
     }
 }

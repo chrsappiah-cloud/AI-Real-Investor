@@ -285,7 +285,7 @@ struct ContentView: View {
             }
 
             VStack(alignment: .leading, spacing: 8) {
-                GovernanceLine(text: "Configure CloudKit container identifiers before production backup.")
+                GovernanceLine(text: "Configure a production sync provider before enabling backup.")
                 GovernanceLine(text: "Add auth, RBAC, audit logging, and secrets management before institutional deployment.")
                 GovernanceLine(text: "Keep AI outputs reviewable, sourced, and committee-approved.")
                 GovernanceLine(text: "Move long-running extraction/scoring jobs to Vapor queues.")
