@@ -12,7 +12,11 @@ import SwiftData
 struct AI_Real_InvestorApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            InvestorProfile.self,
+            PortfolioHolding.self,
+            DealOpportunity.self,
+            StrategyDraft.self,
+            SyncCheckpoint.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
